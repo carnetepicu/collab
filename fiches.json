@@ -1251,6 +1251,28 @@
     "pmy4offx85vm0am",
     "pmy4offy0ms1wph"
    ]
+  },
+  {
+   "id": "fmy4oi94kofjv",
+   "k": "epicu",
+   "cree": 1798305236582,
+   "nom": "Crama Ileana Restaurant",
+   "cat": "Brasserie",
+   "note": 2,
+   "prix": "€€",
+   "ville": "",
+   "adresse": "Piața Teatrului, 557260 Sibiu, Roumanie",
+   "date": "2025-06-26",
+   "auteur": "",
+   "plat": "",
+   "lien": "https://maps.app.goo.gl/j7TYLjf3JFpnZ3vX7?g_st=ic",
+   "avis": "Service un peu long. Les repas sont typiques de la Roumanie mais un peu salé à mon goût.",
+   "lat": 45.79149,
+   "lon": 24.15122,
+   "photos": [
+    "pmy4oi93t9zddzb",
+    "pmy4oi94kavez78"
+   ]
   }
  ]
 }
