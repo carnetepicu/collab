@@ -1,0 +1,1069 @@
+{
+ "vus": [
+  "r-wrap",
+  "r-wok",
+  "r-veloute",
+  "r-tartare-saumon",
+  "r-tartare-boeuf",
+  "r-tapenade",
+  "r-tacos",
+  "r-soupe-coco",
+  "r-soupe-asiatique",
+  "r-saumon-micuit",
+  "r-sauce-persillee",
+  "r-salade-gourmande",
+  "r-salade-lard",
+  "r-salade-pesto",
+  "r-salade-burrata",
+  "r-rougail-tomate",
+  "r-rougail-saucisse",
+  "r-rougail-poitrine",
+  "r-risotto",
+  "r-quiche-lorraine",
+  "r-quiche-asperges",
+  "r-poulet-roti",
+  "r-poulet-olives",
+  "r-poke-bowl",
+  "r-pates-gesier",
+  "r-carbonara",
+  "r-nems",
+  "r-lard-ketchup",
+  "r-hot-dog",
+  "r-guacamole",
+  "r-gratin-munster",
+  "r-gnocchis-chevre",
+  "r-gnocchis",
+  "r-galette",
+  "r-fondue-bretonne",
+  "r-fondu",
+  "r-echine",
+  "r-croziflette",
+  "r-crozet",
+  "r-croq",
+  "r-crevettes",
+  "r-courgettes",
+  "r-coquillette",
+  "r-chouchou",
+  "r-chevre-four",
+  "r-carpaccio",
+  "r-cake",
+  "r-burger-camembert",
+  "r-burger-chevre",
+  "r-bouchon",
+  "r-americain",
+  "r-aiguillettes"
+ ],
+ "fiches": [
+  {
+   "id": "r-wrap",
+   "k": "recette",
+   "nom": "Wrap poulet tandoori",
+   "cat": "Plat",
+   "note": 0,
+   "temps": "",
+   "parts": "",
+   "niv": "",
+   "auteur": "",
+   "intro": "Un wrap savoureux et généreux aux saveurs épicées, avec un poulet tendre enrobé d’une sauce onctueuse et parfumée.",
+   "ing": "4 à 6 aiguillettes de poulet\n10 cl de crème semi-épaisse\n1 oignon rouge\n4 à 6 galettes à wrap\nGruyère râpé\nÉpices tandoori\nHuile d’olive\nMâche (facultatif)",
+   "etapes": "Couper les aiguillettes de poulet en fines lamelles.\nDans une poêle, faire cuire le poulet dans un filet d’huile d’olive pendant 3 minutes, jusqu’à ce qu’il soit mi-cuit.\nAjouter la crème et trois cuillères à soupe de tandoori, mélanger le tout, puis laisser cuire 5 minutes pour terminer la cuisson du poulet.\nÉmincer l’oignon rouge en petits morceaux.\nDans les galettes à wrap, déposer le poulet tandoori, ajouter des morceaux d’oignon rouge et une généreuse quantité de gruyère râpé. Ajouter de la mâche par-dessus selon votre envie.\nPlier les wraps pour bien les refermer.",
+   "avis": "Faire dorer les wraps quelques minutes dans une poêle chaude pour un résultat croustillant et encore plus gourmand.",
+   "cree": 1798277940000,
+   "photos": [
+    "r-wrap"
+   ]
+  },
+  {
+   "id": "r-wok",
+   "k": "recette",
+   "nom": "Wok de bœuf aux légumes",
+   "cat": "Plat",
+   "note": 0,
+   "temps": "",
+   "parts": "",
+   "niv": "",
+   "auteur": "",
+   "intro": "Un wok savoureux et coloré, où la tendreté du bœuf s’accorde à la fraîcheur des légumes croquants.",
+   "ing": "200 g de pâtes chinoises\n2 carottes\n1 à 2 poivrons\n300 g de bœuf\n2 gousses d’ail\nSauce soja\nMiel\nHuile d’olive\nPoivre\nSalade\nCitron (facultatif)\nCacahuètes (facultatif)\nPousses de soja (facultatif)",
+   "etapes": "Couper le bœuf dans le sens de la viande, puis le recouper dans le sens inverse en petits morceaux carrés pour casser les fibres.\nÉmincer le poivron et les carottes. Écraser les gousses d’ail après les avoir décortiquées et avoir retiré le germe.\nDans une poêle, faire revenir le bœuf avec l’ail seulement pour le colorer, sans le cuire. Assaisonner avec du poivre, puis réserver.\nDans la même poêle, faire sauter les légumes jusqu’à ce qu’ils soient cuits mais encore croquants, environ 5 minutes à feu vif.\nDans une casserole, faire cuire les pâtes chinoises selon les indications du paquet, puis égoutter.\nDans un bol, mélanger 4 cuillères à soupe de sauce soja, 2 cuillères à soupe de miel et 2 cuillères à soupe d’huile d’olive.\nDans un wok ou une grande poêle, faire revenir les pâtes, les légumes et le bœuf ensemble pendant 5 minutes, puis ajouter la sauce et bien mélanger.\nPour finir, émincer la salade en fines lamelles puis l’ajouter dans la poêle sans la cuire : faites-la simplement revenir rapidement avec le reste des ingrédients.",
+   "avis": "Pour plus de goût, ajoutez des toppings comme des cacahuètes concassées, des pousses de soja ou un filet de jus de citron pour un maximum de fraîcheur.",
+   "cree": 1798277940000,
+   "photos": [
+    "r-wok"
+   ]
+  },
+  {
+   "id": "r-veloute",
+   "k": "recette",
+   "nom": "Velouté de verts de poireaux aux pommes de terre",
+   "cat": "Entrée",
+   "note": 0,
+   "temps": "",
+   "parts": "",
+   "niv": "",
+   "auteur": "",
+   "intro": "Un velouté doux et réconfortant, aux saveurs délicates et équilibrées.",
+   "ing": "5 à 6 verts de poireaux\n300 g de pommes de terre farineuses\n20 tomates cerises\n1 à 2 cubes de bouillon de bœuf (selon leur puissance)\n800 ml d’eau\n20 g de beurre\n1 c. à café de paprika doux\n½ c. à café de curry doux\n1 branche de thym ou 1 c. à café de thym séché\n1 c. à soupe d’huile d’olive\nPoivre noir fraîchement moulu\nSel",
+   "etapes": "Laver soigneusement les verts de poireaux pour éliminer toute trace de terre, puis les émincer finement.\nÉplucher les pommes de terre et les couper en cubes.\nFaire fondre le beurre dans une grande casserole à feu moyen. Ajouter les poireaux et une pincée de sel. Les faire suer doucement pendant 10 à 15 minutes en remuant régulièrement, sans coloration excessive.\nAjouter le paprika et le curry. Mélanger pendant 30 secondes pour développer leurs arômes.\nIncorporer les tomates cerises coupées en deux et laisser cuire 5 minutes supplémentaires. Elles doivent commencer à se décomposer légèrement.\nAjouter les pommes de terre, le thym, l’eau et le ou les cubes de bouillon. Porter à ébullition.\nRéduire le feu et laisser mijoter 20 à 25 minutes, jusqu’à ce que les pommes de terre soient très tendres.\nRetirer éventuellement la branche de thym puis mixer finement. Ajuster la texture avec un peu d’eau chaude si nécessaire.\nPoivrer à votre goût et rectifier l’assaisonnement.",
+   "avis": "Au moment de servir, ajouter un filet d’huile d’olive.\nServir avec des croûtons grillés pour encore plus de gourmandise.",
+   "cree": 1798277940000,
+   "photos": [
+    "r-veloute"
+   ]
+  },
+  {
+   "id": "r-tartare-saumon",
+   "k": "recette",
+   "nom": "Tartare de saumon et son guacamole",
+   "cat": "Entrée",
+   "note": 0,
+   "temps": "",
+   "parts": "",
+   "niv": "",
+   "auteur": "",
+   "intro": "Un duo frais et raffiné, alliance parfaite entre la douceur du saumon et l’onctuosité du guacamole.",
+   "ing": "400 g de saumon fumé (Si vous n’avez pas de saumon fumé, mettez du saumon frais cuit dans du jus de citron pendant 6 heures minimum au frais.)\n½ échalote\nCiboulette\nCitron\nAneth\nPoivre\nGuacamole",
+   "etapes": "Découper le saumon fumé en petits dés et le mettre dans un saladier.\nAjouter la moitié d’une échalote émincée, de la ciboulette et un peu d’aneth.\nAssaisonner avec du poivre et un filet de jus de citron.\nMettre au frais minimum 30 minutes.\nDRESSAGE\nDresser le tartare de saumon sur un lit de guacamole à l’aide d’un cercle, décorer de ciboulette et d’aneth.\nServir bien frais !",
+   "avis": "Servir avec des toasts grillés.",
+   "cree": 1798277940000,
+   "photos": [
+    "r-tartare-saumon"
+   ]
+  },
+  {
+   "id": "r-tartare-boeuf",
+   "k": "recette",
+   "nom": "Tartare de bœuf",
+   "cat": "Plat",
+   "note": 0,
+   "temps": "",
+   "parts": "",
+   "niv": "",
+   "auteur": "",
+   "intro": "Un grand classique de la cuisine française, frais, savoureux et plein de caractère. À déguster bien frais pour un plaisir authentique.",
+   "ing": "300 g de bœuf très frais (à demander au boucher pour un tartare)\n1 échalote\n1 jaune d’œuf\nFromage râpé (comté ou parmesan)\nHuile d’olive extra vierge\nVinaigre balsamique\nTabasco\nKetchup\nMoutarde ou moutarde à l’ancienne\nCiboulette\nCâpres\nCitron\nFleur de sel",
+   "etapes": "Couper le bœuf en petits morceaux, puis le hacher au couteau afin de casser les fibres.\nMettre ensuite le bœuf dans un saladier avec 4 cuillères à soupe de jus de citron et un peu de fleur de sel, puis le laisser mariner 1 heure au réfrigérateur.\nDans un autre saladier, mettre : un jaune d’œuf, 4 cuillères à soupe d’huile d’olive, 4 cuillères à soupe de vinaigre balsamique, 4 gouttes de tabasco, 2 cuillères à soupe de ketchup, et 2 cuillères à soupe de moutarde à l’ancienne (ou 1 cuillère à soupe de moutarde classique). Bien mélanger le tout.\nAjouter cette préparation au bœuf.\nCiseler un peu de ciboulette, hacher finement les câpres et l’échalote, puis les ajouter au bœuf.\nEnfin, bien mélanger l’ensemble.\nParsemer de fromage râpé et servir aussitôt.",
+   "avis": "Utilisez un morceau de bœuf dans le filet ou le rumsteck pour un résultat tendre et savoureux.\nServez votre tartare bien frais avec des frites maison croustillantes et une salade verte.\nLe citron ne cuit pas la viande : le bœuf et l’œuf restent crus. Gardez-les au réfrigérateur jusqu’au dernier moment et mangez le tartare le jour même.\nDéconseillé aux femmes enceintes, aux jeunes enfants et aux personnes âgées ou fragiles.",
+   "cree": 1798277940000,
+   "photos": [
+    "r-tartare-boeuf"
+   ]
+  },
+  {
+   "id": "r-tapenade",
+   "k": "recette",
+   "nom": "Tapenade de chorizo",
+   "cat": "Apéro",
+   "note": 0,
+   "temps": "",
+   "parts": "",
+   "niv": "",
+   "auteur": "",
+   "intro": "Une tapenade crémeuse et relevée, idéale à l’apéritif sur du pain grillé ou des toasts croustillants.",
+   "ing": "200 à 250 g de chorizo fort ou doux\n400 g de Skyr\n100 g de St Môret\n1 citron et demi\n100 g de tomates séchées\n1 grosse poignée de persil\nHuile d’olive",
+   "etapes": "Enlever le boyau du chorizo. Couper en morceaux ou en rondelles le chorizo puis le faire revenir dans une poêle chaude pendant 5 minutes pour qu’il rende son gras.\nÉmincer le persil et couper en petits morceaux les tomates séchées. Couper les citrons en deux.\nDans la poêle, ajouter les tomates séchées, le persil puis faire revenir hors du feu tant que la poêle est chaude, puis ajouter le jus d’un demi-citron.\nDans un mixeur, mettre le contenu de la poêle et mixer très finement avec un filet d’huile d’olive pour obtenir une sorte de pâte.\nDans un saladier, mettre le Skyr, le St Môret, le jus de citron restant, la préparation de chorizo et mélanger le tout pour obtenir un mélange homogène.",
+   "avis": "Mettre au frais minimum 2 heures avant de servir. La tapenade devra être onctueuse.",
+   "cree": 1798277940000,
+   "photos": [
+    "r-tapenade"
+   ]
+  },
+  {
+   "id": "r-tacos",
+   "k": "recette",
+   "nom": "Tacos",
+   "cat": "Plat",
+   "note": 0,
+   "temps": "",
+   "parts": "",
+   "niv": "",
+   "auteur": "",
+   "intro": "Garnis généreusement, grillés à la perfection et fondants à cœur, les tacos maison sont un délice à personnaliser selon vos envies.\nCroustillants à l’extérieur, fondants à l’intérieur : le tacos maison, un incontournable à partager !",
+   "ing": "Galettes de blé (fajitas)\n4 blancs de poulet ou 500 g de viande hachée\n1 poivron\nHuile d’olive\nPaprika\nPersil\nGruyère\nLaitue (optionnel)\nCrème fraîche\nSauce samouraï\nBeurre\nAvec la viande hachée : chèvre (optionnel)\nAvec le poulet : cheddar (optionnel)",
+   "etapes": "Préparer une marinade en mélangeant l’huile d’olive, le paprika et le persil, puis y ajouter la viande.\nSi c’est du poulet, le couper en petits cubes.\nCouper le poivron en dés.\nDans une poêle bien chaude, faire cuire la viande marinée 8 à 10 minutes en remuant, jusqu’à ce qu’elle soit cuite à cœur : le poulet doit être blanc et la viande hachée ne doit plus être rosée.\nDéposer les galettes sur un plan de travail et étaler 3 cuillères à café de crème fraîche sur chacune.\nAjouter la viande cuite, puis le poivron.\nAjouter la laitue (optionnel).\nNapper de sauce samouraï (ou une autre sauce selon les goûts).\nAjouter une bonne dose de gruyère, puis éventuellement un autre fromage en fonction de la viande choisie.\nPlier la galette, déposer un peu de beurre sur le dessus et enfourner à 180 °C pendant 5 à 10 minutes, jusqu’à ce qu’elle soit bien dorée.",
+   "avis": "",
+   "cree": 1798277940000,
+   "photos": [
+    "r-tacos"
+   ]
+  },
+  {
+   "id": "r-soupe-coco",
+   "k": "recette",
+   "nom": "Soupe coco curry rouge",
+   "cat": "Plat",
+   "note": 0,
+   "temps": "",
+   "parts": "",
+   "niv": "",
+   "auteur": "",
+   "intro": "Une soupe thaïlandaise parfumée et réconfortante, à la fois onctueuse, épicée et pleine de saveurs.",
+   "ing": "500 ml de lait de coco\n300 ml de bouillon de poulet\nHuile d’olive\n60 g de curry rouge\nSauce soja salée\nVinaigre de riz\nMaggi\nPersil",
+   "etapes": "Dans une casserole, faire chauffer 2 cuillères à soupe d’huile d’olive.\nAjouter la pâte de curry rouge et la faire revenir pendant 30 secondes afin de libérer les arômes.\nVerser ensuite le lait de coco et le bouillon de poulet, puis laisser mijoter environ 1 minute à feu doux.\nAjouter 2 cuillères à soupe de sauce soja salée, 1 cuillère à soupe de Maggi et 1 cuillère à café de vinaigre de riz.\nBien mélanger.\nAu moment de servir, ajouter un filet d’huile d’olive et parsemer de persil.",
+   "avis": "Accompagnement : servir avec des nems croustillants qui se marient parfaitement avec la douceur et l’onctuosité de la soupe.",
+   "cree": 1798277940000,
+   "photos": [
+    "r-soupe-coco"
+   ]
+  },
+  {
+   "id": "r-soupe-asiatique",
+   "k": "recette",
+   "nom": "Soupe asiatique",
+   "cat": "Plat",
+   "note": 0,
+   "temps": "",
+   "parts": "",
+   "niv": "",
+   "auteur": "",
+   "intro": "Saucisse et saveurs d’Asie\nUne soupe réconfortante et parfumée, où la douceur du bouillon rencontre les notes umami de la sauce soja et de l’huître, relevées par le gingembre.\nUn bol de voyage au cœur de l’Asie !",
+   "ing": "2 saucisses (ou 2 tranches de lard)\n40 cl d’eau\n1 cube de bouillon de bœuf\n1 échalote\n2 poignées de salade (roquette, mâche ou jeunes pousses)\n2 cuillères à café de sauce huître\n2 cuillères à soupe de sauce soja salée\n2 cuillères à soupe de vinaigre de riz\n2 cm de gingembre frais",
+   "etapes": "Émincer l’échalote, râper le gingembre et couper la viande en lamelles ou en rondelles.\nFaire revenir dans une poêle la moitié des échalotes et la viande jusqu’à ce qu’elle soit bien saisie. Réserver.\nDans une casserole, porter l’eau à ébullition et y dissoudre le cube de bouillon de bœuf.\nDans deux bols à soupe, déposer dans chacun : 1 cuillère à café de sauce huître, 1 cuillère à soupe de vinaigre de riz, 1 cuillère à soupe de sauce soja, puis ajouter le reste d’échalote et le gingembre râpé.\nVerser le bouillon de bœuf chaud dans les bols.\nAjouter la viande et une petite poignée de salade juste avant de servir.",
+   "avis": "Vous pouvez varier la viande (poulet, bœuf ou crevettes) et ajuster les assaisonnements selon votre goût.\nPour encore plus de saveurs, ajoutez quelques herbes fraîches (coriandre, basilic thaï) ou un filet de citron vert.",
+   "cree": 1798277940000,
+   "photos": [
+    "r-soupe-asiatique"
+   ]
+  },
+  {
+   "id": "r-saumon-micuit",
+   "k": "recette",
+   "nom": "Saumon mi-cuit",
+   "cat": "Plat",
+   "note": 0,
+   "temps": "",
+   "parts": "",
+   "niv": "",
+   "auteur": "",
+   "intro": "Une cuisson douce et maîtrisée qui préserve la tendreté du saumon et révèle toute la fraîcheur des herbes et des aromates.",
+   "ing": "2 pavés de saumon sans peau\nSel\nAneth et/ou ciboulette\nGrains de poivre rouge et/ou noir\nHuile d’olive",
+   "etapes": "Dans un plat, déposer les pavés de saumon sans peau.\nFaire un mélange avec 6 cuillères à café de sel, deux cuillères à café de poivre en grains moulu, et de l’aneth et/ou de la ciboulette en abondance. (Facultatif)\nDéposer le mélange sur la tranche supérieure du saumon puis mettre au réfrigérateur pendant 1 heure avec un film par-dessus. Il est possible de garder un peu de mélange pour mettre sur le saumon après la cuisson. (Facultatif)\nRetirer le saumon du réfrigérateur et rincer délicatement sous l’eau froide pour enlever le mélange sans casser la chair. (Facultatif)\nDans une poêle, mettre du papier cuisson avec un filet d’huile d’olive à blanc et faire chauffer.\nPoser les pavés de saumon sur le papier cuisson pour une cuisson légère mi-cuite pendant 4 minutes maximum.",
+   "avis": "Le dessous du saumon doit avoir une légère coloration.\nLa cuisson parfaite est obtenue quand le dessus devient tiède mais pas cuit.",
+   "cree": 1798277940000,
+   "photos": [
+    "r-saumon-micuit"
+   ]
+  },
+  {
+   "id": "r-sauce-persillee",
+   "k": "recette",
+   "nom": "Sauce persillée aux câpres",
+   "cat": "Accompagnement",
+   "note": 0,
+   "temps": "",
+   "parts": "",
+   "niv": "",
+   "auteur": "",
+   "intro": "Une sauce fraîche, onctueuse et parfumée, idéale pour accompagner poissons, viandes ou légumes vapeur.",
+   "ing": "1 échalote\n10 câpres\n4 branches de persil frisé\n20 cl de crème légère demi-épaisse",
+   "etapes": "Émincez finement l’échalote.\nCiselez le persil.\nVersez dans un mixeur (ou un shaker adapté avec mixeur plongeant) la crème, l’échalote, les câpres et le persil.\nMixez jusqu’à obtenir une préparation lisse et homogène, sans morceaux.",
+   "avis": "Servir bien frais pour plus de fraîcheur !",
+   "cree": 1798277940000,
+   "photos": [
+    "r-sauce-persillee"
+   ]
+  },
+  {
+   "id": "r-salade-gourmande",
+   "k": "recette",
+   "nom": "Salade gourmande",
+   "cat": "Plat",
+   "note": 0,
+   "temps": "",
+   "parts": "",
+   "niv": "",
+   "auteur": "",
+   "intro": "Une salade équilibrée et savoureuse où se mêlent le fondant du fromage, le goût fumé du magret et le croustillant des croûtons.",
+   "ing": "Salade\nTomates séchées\nMozzarella ou chèvre ou munster\nMagret de canard tranché\nCroûtons\n1 oignon\n400 g de lardons\nVinaigrette\nHuile d’olive (optionnel)",
+   "etapes": "Émincer un oignon.\nFaire revenir l’oignon avec les lardons.\nDans une assiette, dresser la salade en mettant d’abord les feuilles de salade, puis les éléments chauds, et enfin les éléments froids.\nAjouter de la vinaigrette selon votre goût.\nFacultatif : terminer avec un filet d’huile d’olive pour plus de saveur.",
+   "avis": "Pour encore plus de gourmandise, faites légèrement toaster les croûtons à l’huile d’olive et aux herbes.",
+   "cree": 1798277940000,
+   "photos": [
+    "r-salade-gourmande"
+   ]
+  },
+  {
+   "id": "r-salade-lard",
+   "k": "recette",
+   "nom": "Salade de pâtes lard, cheddar et tomates séchées",
+   "cat": "Plat",
+   "note": 0,
+   "temps": "",
+   "parts": "",
+   "niv": "",
+   "auteur": "",
+   "intro": "Une salade généreuse et savoureuse, où le crémeux de la sauce se marie à la gourmandise du cheddar, du lard croustillant et des tomates séchées.",
+   "ing": "700 g de pâtes\n12 tranches de lard\n2 échalotes\n150 g de cheddar râpé\n200 g de crème fraîche\n200 g de tomates séchées\nOignons frits\nPaprika\nCumin",
+   "etapes": "Faire cuire les pâtes dans un grand volume d’eau salée. Une fois cuites, les égoutter puis les passer sous l’eau froide afin d’arrêter la cuisson et de les refroidir.\nFaire cuire les tranches de lard dans une poêle jusqu’à ce qu’elles soient bien croustillantes. Puis les couper en petits morceaux fins.\nDans un mixeur, mettre les échalotes épluchées, les tomates séchées, la crème fraîche, une pincée de paprika et de cumin selon vos goûts, puis mixer jusqu’à obtention d’une sauce onctueuse.\nDans un grand saladier, mettre les pâtes, les morceaux de lard, la sauce à la crème fraîche, le cheddar râpé et les oignons frits. Bien mélanger jusqu’à ce que tous les ingrédients soient bien enrobés.",
+   "avis": "Pour encore plus de saveurs, laissez reposer la salade au frais pendant 30 minutes avant de servir : les arômes se mêleront parfaitement et la salade n’en sera que meilleure.",
+   "cree": 1798277700000,
+   "photos": [
+    "r-salade-lard"
+   ]
+  },
+  {
+   "id": "r-salade-pesto",
+   "k": "recette",
+   "nom": "Salade de pâtes au pesto",
+   "cat": "Plat",
+   "note": 0,
+   "temps": "",
+   "parts": "",
+   "niv": "",
+   "auteur": "",
+   "intro": "Une salade estivale et gourmande, où le pesto parfumé s’accorde à la fraîcheur de la mozzarella et à la douceur des tomates.",
+   "ing": "700 g de pâtes\n3 grosses mozzarellas\n250 g de tomates\n2 échalotes\n200 g de pesto vert\n200 g de lardons\nMoutarde\nVinaigre balsamique\nEau",
+   "etapes": "Faire cuire les pâtes dans un grand volume d’eau salée. Une fois cuites, les égoutter puis les passer sous l’eau froide afin d’arrêter la cuisson et de les refroidir.\nCouper la mozzarella et les tomates en dés. Émincer finement les échalotes.\nFaire revenir les lardons dans une poêle jusqu’à ce qu’ils soient bien dorés.\nDans un bol, mélanger le gras des lardons, le pesto vert, 4 cuillères à soupe de moutarde, 4 cuillères à soupe de vinaigre balsamique et 2 cuillères à soupe d’eau. Bien fouetter jusqu’à obtenir une sauce homogène et légèrement fluide.\nDans un grand saladier, mettre les pâtes, ajouter les lardons, les échalotes, la mozzarella, les tomates et la sauce au pesto. Bien mélanger pour enrober tous les ingrédients et servir frais.",
+   "avis": "Pour encore plus de saveur, laissez reposer la salade au frais pendant 30 minutes avant de servir afin que les arômes se mêlent parfaitement.",
+   "cree": 1798277700000,
+   "photos": [
+    "r-salade-pesto"
+   ]
+  },
+  {
+   "id": "r-salade-burrata",
+   "k": "recette",
+   "nom": "Salade burrata et poulet",
+   "cat": "Plat",
+   "note": 0,
+   "temps": "",
+   "parts": "",
+   "niv": "",
+   "auteur": "",
+   "intro": "Une salade fraîche et gourmande où la douceur de la burrata rencontre le fondant du poulet.",
+   "ing": "Mâche\n1 blanc de poulet cuit\n1 burrata\nOignons frits\nVinaigrette à l’échalote\nSauce moutarde-miel",
+   "etapes": "Couper le blanc de poulet en petits morceaux.\nDans une assiette, disposer la mâche dans la quantité souhaitée.\nDéposer la burrata au centre de l’assiette.\nRépartir les morceaux de poulet sur la salade et parsemer d’oignons frits.\nAjouter la vinaigrette à l’échalote et la sauce moutarde-miel.",
+   "avis": "Pour encore plus de goût, il est possible d’ajouter un filet de crème balsamique.",
+   "cree": 1798277700000,
+   "photos": [
+    "r-salade-burrata"
+   ]
+  },
+  {
+   "id": "r-rougail-tomate",
+   "k": "recette",
+   "nom": "Rougail tomate",
+   "cat": "Accompagnement",
+   "note": 0,
+   "temps": "",
+   "parts": "",
+   "niv": "",
+   "auteur": "",
+   "intro": "Saveurs de La Réunion\nUn condiment frais et parfumé, véritable emblème de la cuisine réunionnaise, qui apporte soleil et caractère à tous vos plats.",
+   "ing": "4 tomates bien mûres\n3 échalotes\n2 cm de gingembre frais\n2 cuillères à soupe d’huile d’olive\n1 cuillère à soupe de jus de citron ou zeste de combava râpé\nCiboulette (ou oignon vert)",
+   "etapes": "Couper les tomates en deux, retirer les pépins et récupérer uniquement la chair. Couper la chair en petits dés.\nRâper le gingembre, émincer les échalotes et ciseler la ciboulette.\nDans un saladier, mélanger la chair de tomate, les échalotes, le gingembre et la ciboulette. Ajouter l’huile d’olive, le zeste de combava râpé (ou le jus de citron), puis bien mélanger.\nPlacer au frais pendant au moins 2 heures avant de servir, afin de laisser les saveurs se développer.",
+   "avis": "Pour plus de piquant, vous pouvez ajouter un piment (rouge ou oiseau).\nPour encore plus de fraîcheur, ajoutez une à deux cuillères à soupe de vinaigre balsamique.",
+   "cree": 1798277700000,
+   "photos": [
+    "r-rougail-tomate"
+   ]
+  },
+  {
+   "id": "r-rougail-saucisse",
+   "k": "recette",
+   "nom": "Rougail saucisse",
+   "cat": "Plat",
+   "note": 0,
+   "temps": "",
+   "parts": "",
+   "niv": "",
+   "auteur": "",
+   "intro": "Recette de mon papy\nUn grand classique réunionnais, simple, généreux et plein de saveurs. Parfait pour un repas convivial en famille !",
+   "ing": "4 à 5 saucisses fumées (Montbéliard)\n1 oignon\n3 tomates\nHuile de tournesol\nGingembre\nCurcuma\nPoivre\nPersil\nPiment en supplément (optionnel)\nEau",
+   "etapes": "Couper les saucisses en rondelles, plus ou moins fines selon vos préférences.\nÉmincer l’oignon et râper un petit morceau de gingembre.\nCouper les tomates en petits dés.\nDans une marmite, verser de l’huile de tournesol et y faire revenir les saucisses pour les dorer légèrement.\nAjouter l’oignon et le gingembre, puis assaisonner avec du poivre et du persil. Faire revenir pendant 2 à 3 minutes.\nIncorporer 1 à 2 cuillères à soupe de curcuma et mélanger pendant 2 à 3 minutes supplémentaires.\nAjouter les tomates en dés et un cinquième d’un petit verre d’eau.\nLaisser mijoter pendant 10 minutes, jusqu’à ce que l’eau s’évapore et que la sauce atteigne la consistance souhaitée.\nAjuster l’assaisonnement selon vos goûts.\nAjouter du piment si désiré (optionnel).",
+   "avis": "Plus vous laissez mijoter, meilleur sera le goût !\nVous pouvez accompagner votre rougail saucisse avec du riz blanc, des lentilles ou des grains.",
+   "cree": 1798277700000,
+   "photos": [
+    "r-rougail-saucisse"
+   ]
+  },
+  {
+   "id": "r-rougail-poitrine",
+   "k": "recette",
+   "nom": "Rougail poitrine de porc",
+   "cat": "Plat",
+   "note": 0,
+   "temps": "",
+   "parts": "",
+   "niv": "",
+   "auteur": "",
+   "intro": "Un plat réunionnais plein de saveurs, alliant la tendreté de la poitrine de porc à une sauce épicée et parfumée.",
+   "ing": "6 tranches de poitrine de porc\n4 à 6 tomates rondes\n1 à 2 oignons rouges\nGingembre\nPoivre\nSauce soja salée\nCurcuma\nThym\nHuile de tournesol",
+   "etapes": "Émincer l’oignon, couper en carrés les tomates, râper un peu de gingembre et enlever les os de la poitrine.\nDans une casserole, faire revenir la poitrine avec les oignons et le gingembre jusqu’à coloration de la viande avec de l’huile de tournesol.\nAjouter 2 cuillères à soupe de curcuma et 3 cuillères à soupe de sauce soja, puis assaisonner avec du poivre et du thym pendant 5 minutes pour que la viande s’imprègne des goûts.\nAjouter les tomates et laisser mijoter jusqu’à ce que les tomates soient sous forme de sauce, environ 20 minutes.\nRectifier l’assaisonnement selon vos goûts.",
+   "avis": "Servir bien chaud avec du riz créole.",
+   "cree": 1798277700000,
+   "photos": [
+    "r-rougail-poitrine"
+   ]
+  },
+  {
+   "id": "r-risotto",
+   "k": "recette",
+   "nom": "Risotto",
+   "cat": "Plat",
+   "note": 0,
+   "temps": "",
+   "parts": "",
+   "niv": "",
+   "auteur": "",
+   "intro": "Un risotto crémeux et parfumé, tout en simplicité, pour un moment de pur réconfort à l’italienne.",
+   "ing": "Riz à risotto (environ 1 grand verre)\n1 litre d’eau au bouillon (bœuf ou poulet)\nHuile d’olive\nPoivre\nPersil\nFromage\nCumin",
+   "etapes": "Mettre un litre d’eau dans une casserole pour préparer un bouillon de bœuf ou de poulet.\nDans une poêle, verser une bonne quantité d’huile d’olive.\nAjouter le riz à risotto et le faire revenir moins d’une minute pour éviter qu’il brûle.\nAjouter cinq louches de bouillon, puis continuer à rajouter du bouillon petit à petit jusqu’à ce que le riz soit cuit (environ 30 minutes).\nEn même temps, assaisonner avec du poivre, du persil et un peu de cumin.\nIncorporer du fromage râpé (tome ou comté) dans le risotto.\nAu moment de servir, ajouter un filet d’huile d’olive et un peu de fromage sur chaque assiette.",
+   "avis": "Remuez régulièrement le risotto pour libérer l’amidon et obtenir une texture crémeuse.\nUtilisez un bon bouillon maison pour encore plus de goût.",
+   "cree": 1798277700000,
+   "photos": [
+    "r-risotto"
+   ]
+  },
+  {
+   "id": "r-quiche-lorraine",
+   "k": "recette",
+   "nom": "Quiche lorraine",
+   "cat": "Plat",
+   "note": 0,
+   "temps": "",
+   "parts": "",
+   "niv": "",
+   "auteur": "",
+   "intro": "Une quiche dorée et fondante, où le croustillant de la pâte rencontre la douceur de l’appareil et le goût fumé des lardons.",
+   "ing": "2 œufs\n300 g de lardons\n300 g de crème fraîche épaisse\n1 pâte feuilletée\nPoivre du moulin",
+   "etapes": "Préchauffer le four à 200 °C (chaleur classique).\nDérouler la pâte feuilletée dans un plat à quiche. Piquer le fond à la fourchette, puis la précuire à blanc pendant 10 minutes pour éviter qu’elle n’absorbe l’humidité.\nDans un bol, battre les œufs avec la crème fraîche. Assaisonner généreusement de poivre selon votre goût.\nRépartir les lardons sur le fond de pâte, puis verser la préparation à base d’œufs par-dessus.\nEnfourner pendant 45 minutes à 200 °C (chaleur classique), jusqu’à ce que la quiche soit bien dorée et prise.\nLaisser reposer 5 à 10 minutes avant de déguster pour que la quiche se tienne parfaitement.",
+   "avis": "La quiche doit être bien dorée sur le dessus.\nElle est prête dès que le centre n’est plus coulant.",
+   "cree": 1798277700000,
+   "photos": [
+    "r-quiche-lorraine"
+   ]
+  },
+  {
+   "id": "r-quiche-asperges",
+   "k": "recette",
+   "nom": "Quiche asperges, jambon et chèvre",
+   "cat": "Plat",
+   "note": 0,
+   "temps": "",
+   "parts": "",
+   "niv": "",
+   "auteur": "",
+   "intro": "Une quiche printanière et gourmande, où la fraîcheur des asperges rencontre le caractère du chèvre et la finesse du jambon sec.",
+   "ing": "Environ 10 asperges vertes\n6 tranches de jambon sec\nLa moitié d’une bûche de chèvre\n2 œufs\n100 ml de crème fraîche\n100 ml de lait\nPoivre\nSel\n1 pâte brisée\nBeurre (pour le moule)",
+   "etapes": "Préparer les asperges en coupant la partie dure à leur base.\nPréchauffer le four à 180 °C.\nPorter une casserole d’eau à ébullition, puis y plonger les asperges pendant 5 minutes. Les égoutter et les laisser refroidir quelques instants.\nBeurrer un moule à tarte, puis y déposer la pâte brisée. Piquer le fond à l’aide d’une fourchette.\nDans un saladier, battre les œufs avec le lait et la crème fraîche. Assaisonner avec un peu de poivre et, si nécessaire, une pincée de sel.\nRépartir le jambon sec coupé en morceaux sur le fond de tarte, puis ajouter les asperges.\nVerser la préparation aux œufs sur l’ensemble.\nCouper le chèvre en rondelles et les disposer sur le dessus de la quiche.\nEnfourner pendant environ 40 minutes, jusqu’à ce que la quiche soit bien prise et légèrement dorée.\nVérifier la cuisson de la quiche : celle-ci ne doit pas être liquide au milieu.\nLaisser reposer la tarte pendant 5 à 10 minutes.",
+   "avis": "Servez tiède avec une salade de roquette et quelques copeaux de parmesan pour une touche de fraîcheur et d’élégance.",
+   "cree": 1798277700000,
+   "photos": [
+    "r-quiche-asperges"
+   ]
+  },
+  {
+   "id": "r-poulet-roti",
+   "k": "recette",
+   "nom": "Poulet rôti sauce foie de volaille",
+   "cat": "Plat",
+   "note": 0,
+   "temps": "",
+   "parts": "",
+   "niv": "",
+   "auteur": "",
+   "intro": "Une sauce onctueuse et gourmande qui sublime le poulet rôti et révèle toute la richesse des saveurs de la volaille.",
+   "ing": "1 poulet cru d’environ 1,2 kg\n300 g de foie de volaille\n200 g de lardons\n20 cl de crème\n20 cl de vin blanc\n20 cl d’eau\n1 oignon",
+   "etapes": "Émincer un oignon puis le faire revenir dans une poêle avec les lardons.\nAjouter le foie de volaille coupé en petits morceaux dans la poêle.\nDéglacer avec le vin blanc puis laisser cuire 5 minutes. Ajouter ensuite la crème et laisser mijoter jusqu’à obtenir une sauce onctueuse.\nDans un plat, disposer le poulet cru et ajouter les 20 cl d’eau, puis verser la sauce avec les morceaux de foie et de lardons en nappant bien le poulet.\nEnfourner à 200 °C (chaleur statique) pendant 30 minutes. Arroser le poulet avec la sauce, puis remettre au four pour 30 minutes supplémentaires.\nSortir le poulet du four et bien l’arroser avec la sauce pour qu’il reste tendre et savoureux.\nAugmenter la température du four à 240 °C (chaleur traditionnelle) et remettre le poulet pendant 15 minutes pour le dorer avant de le servir.",
+   "avis": "Au moment de servir, nappez généreusement le poulet de sauce pour qu’il soit bien juteux.\nLe poulet peut simplement être servi avec des pâtes fraîches ou du riz.",
+   "cree": 1798277700000,
+   "photos": [
+    "r-poulet-roti"
+   ]
+  },
+  {
+   "id": "r-poulet-olives",
+   "k": "recette",
+   "nom": "Poulet aux olives et carottes",
+   "cat": "Plat",
+   "note": 0,
+   "temps": "",
+   "parts": "",
+   "niv": "",
+   "auteur": "",
+   "intro": "Un plat savoureux et parfumé, parfait pour un repas convivial et réconfortant !",
+   "ing": "2 carottes\n20 olives vertes\n8 à 10 morceaux de poulet\n2 échalotes\nPersil frais\nCumin\nPaprika\nHuile neutre\nBeurre",
+   "etapes": "Préchauffez le four à 200 °C (ou 180 °C en chaleur tournante).\nDans une poêle, faites dorer les morceaux de poulet côté peau avec un filet d’huile neutre et une noisette de beurre, jusqu’à ce qu’ils soient bien colorés.\nRetirez et égouttez le poulet sur du papier absorbant.\nCoupez les carottes en rondelles, puis ciselez finement les échalotes et le persil.\nDans un saladier, mélangez le poulet avec les échalotes, le persil, le cumin, l’huile neutre et le paprika afin de bien l’enrober de marinade.\nDans un plat allant au four, disposez les rondelles de carottes et les olives vertes au fond.\nDéposez les morceaux de poulet par-dessus, côté peau vers le haut, puis versez le reste de la marinade.\nAjoutez environ 1 à 2 cm d’eau dans le fond du plat pour permettre la cuisson des carottes et éviter que le poulet ne se dessèche.\nSaupoudrez légèrement la peau du poulet avec un peu de paprika pour une belle coloration.\nEnfournez pendant 1 h 20, jusqu’à ce que le poulet soit bien doré et les carottes fondantes.",
+   "avis": "Vous pouvez ajouter quelques olives en cours de cuisson pour encore plus de saveurs.\nServez avec du riz, du quinoa ou une salade verte.\nPour une touche encore plus parfumée, ajoutez un peu de citron confit ou de zeste de citron dans la marinade.",
+   "cree": 1798277700000,
+   "photos": [
+    "r-poulet-olives"
+   ]
+  },
+  {
+   "id": "r-poke-bowl",
+   "k": "recette",
+   "nom": "Poké bowl",
+   "cat": "Plat",
+   "note": 0,
+   "temps": "",
+   "parts": "",
+   "niv": "",
+   "auteur": "",
+   "intro": "Un plat frais, coloré et équilibré, à personnaliser selon vos envies !",
+   "ing": "BASE\nRiz\nPROTÉINES (AU CHOIX)\nSaumon\nThon\nPoulet teriyaki\nLÉGUMES & GARNITURES\nRadis\nTomates\nChou rouge\nGuacamole\nSkyr\nTOPPINGS (AU CHOIX)\nSauce balsamique\nSauce soja\nPépins de grenade\nOignons frits\nPersil\nCébette",
+   "etapes": "Faites cuire le riz, puis laissez-le refroidir complètement.\nLavez et préparez tous les légumes : coupez les radis et les tomates, puis émincez finement le chou rouge.\nDéposez le riz froid au fond d’un bol ou d’un récipient.\nDisposez harmonieusement les légumes frais sur les côtés.\nAjoutez le guacamole et le skyr sur un côté du bol, au-dessus du riz.\nPlacez la protéine choisie au centre.\nParsemez avec les toppings de votre choix, puis ajoutez la sauce souhaitée.",
+   "avis": "Mélangez juste avant de déguster pour profiter de toutes les saveurs et textures !",
+   "cree": 1798277700000,
+   "photos": [
+    "r-poke-bowl"
+   ]
+  },
+  {
+   "id": "r-pates-gesier",
+   "k": "recette",
+   "nom": "Pâtes aux gésiers et au Boursin",
+   "cat": "Plat",
+   "note": 0,
+   "temps": "",
+   "parts": "",
+   "niv": "",
+   "auteur": "",
+   "intro": "Un plat crémeux et savoureux où le fondant du gésier rencontre la douceur du Boursin, relevé d’une touche subtile de whisky.",
+   "ing": "400 g de pâtes\n300 g de gésiers\n100 g de Boursin\n10 cl de crème liquide semi-épaisse\n3 échalotes\nHuile d’olive\nPoivre\nPersil frais\nWhisky (facultatif)",
+   "etapes": "Dans une casserole, faire cuire les pâtes al dente.\nÉmincer les échalotes puis les mettre dans une poêle avec un filet d’huile d’olive. Laisser suer à feu doux.\nAjouter les gésiers et faire revenir pendant 3 minutes, ou 10 minutes si vous n’utilisez pas de whisky.\nAjouter deux cuillères à soupe de whisky hors du feu, puis remettre sur le feu pendant 5 à 7 minutes pour faire évaporer l’alcool.\nAjouter le Boursin et la crème liquide directement dans la poêle avec les gésiers. Mélanger jusqu’à obtention d’une sauce onctueuse.\nAssaisonner avec le poivre et le persil hors du feu. Mélanger délicatement.",
+   "avis": "Le whisky Buffalo Trace ajoute une note de vanille.\nPour le service, mettre les pâtes dans une assiette creuse et napper de la sauce avec les gésiers.",
+   "cree": 1798277700000,
+   "photos": [
+    "r-pates-gesier"
+   ]
+  },
+  {
+   "id": "r-carbonara",
+   "k": "recette",
+   "nom": "Pâtes à la carbonara",
+   "cat": "Plat",
+   "note": 0,
+   "temps": "",
+   "parts": "",
+   "niv": "",
+   "auteur": "",
+   "intro": "La simplicité italienne qui sublime des ingrédients d’exception.",
+   "ing": "500 g de pâtes fraîches\n250 g de guanciale ou de lardons à défaut\n4 œufs\n100 g de parmesan ou de pecorino\nPoivre noir du moulin",
+   "etapes": "Dans une casserole, faire bouillir de l’eau avec un peu de sel, puis y mettre les pâtes.\nEn parallèle, dans une poêle, faire cuire le guanciale coupé en petits morceaux jusqu’à ce qu’il soit presque croustillant. Réserver le guanciale.\nPour la carbonara, dans un bol, mettre 4 jaunes d’œufs, ajouter une louche d’eau de cuisson des pâtes, le jus du guanciale, un peu de poivre et le parmesan. Enfin, mélanger le tout.\nDans la poêle où le guanciale a cuit (sans la nettoyer), mettre les pâtes dedans hors du feu et les faire revenir tout en ajoutant au fur et à mesure la carbonara sans la faire cuire.",
+   "avis": "Servir directement après ajout de la carbonara aux pâtes.\nDans l’assiette, pour plus de gourmandise, parsemer de parmesan.",
+   "cree": 1798277700000,
+   "photos": [
+    "r-carbonara"
+   ]
+  },
+  {
+   "id": "r-nems",
+   "k": "recette",
+   "nom": "Nems maison",
+   "cat": "Entrée",
+   "note": 0,
+   "temps": "",
+   "parts": "",
+   "niv": "",
+   "auteur": "",
+   "intro": "Croustillants à l’extérieur et savoureux à l’intérieur, ces nems maison sont faciles à préparer et parfaits à partager.\nPréparez-les à l’avance et régalez-vous quand vous le souhaitez !",
+   "ing": "Feuilles de riz\n800 g de blancs de poulet\n2 carottes\n75 g de vermicelles de riz\n1 échalote\nGingembre frais\nZeste d’1 citron\nPersil frais\nSauce soja salée\nVinaigre de riz\nHuile de friture\nEau",
+   "etapes": "Mettre les vermicelles dans une casserole d’eau tiède pendant 30 minutes.\nÉmincer l’échalote en très petits morceaux, râper les carottes et hacher le persil.\nHacher finement les blancs de poulet.\nDans un saladier, mélanger le poulet haché, l’échalote, les carottes et le persil.\nAjouter les vermicelles en les coupant en petits morceaux à l’aide de ciseaux.\nAjouter un peu de gingembre pour le goût ainsi qu’un peu de zeste de citron (5 ou 6 coups de râpe).\nAjouter une cuillère à café de vinaigre de riz, mais pas plus car le goût est très fort.\nAjouter 4 cuillères à soupe de sauce soja salée.\nMélanger le tout jusqu’à obtenir une préparation homogène.\nTremper les feuilles de riz dans de l’eau pour les assouplir au fur et à mesure, sinon elles risquent de casser.\nAjouter la farce, puis replier les côtés sur la garniture avant de rouler le tout.\nFaire frire les nems dans de l’huile de friture jusqu’à ce qu’ils soient bien dorés et que le poulet soit cuit à cœur.\nVous pouvez ensuite les congeler ou les manger directement.",
+   "avis": "Accompagnez vos nems d’une sauce nuoc-mâm ou d’une sauce soja citronnée pour encore plus de saveurs !",
+   "cree": 1798277700000,
+   "photos": [
+    "r-nems"
+   ]
+  },
+  {
+   "id": "r-lard-ketchup",
+   "k": "recette",
+   "nom": "Lard mariné au ketchup",
+   "cat": "Plat",
+   "note": 0,
+   "temps": "",
+   "parts": "",
+   "niv": "",
+   "auteur": "",
+   "intro": "Simple et savoureux, ce lard mariné au ketchup grillé dévoile des saveurs légèrement fumées et relevées qui raviront les amateurs de cuisine conviviale.",
+   "ing": "8 tranches de lard\n10 cuillères à soupe de ketchup\n6 cuillères à soupe d’huile d’olive\nPaprika en poudre\nPersil frais ou séché",
+   "etapes": "Dans un bol, mettre le ketchup, l’huile d’olive, du persil et une bonne dose de paprika en poudre.\nMélanger le tout et ajuster l’assaisonnement en ajoutant du ketchup si nécessaire.\nDans un plat, disposer les tranches de lard et verser la sauce par-dessus. Bien mélanger pour que les tranches soient parfaitement enrobées.\nLaisser mariner au réfrigérateur pendant 1 à 2 heures pour que les saveurs imprègnent bien la viande.\nFaire cuire à la plancha ou au barbecue des deux côtés jusqu’à ce que les tranches soient bien dorées et légèrement caramélisées.",
+   "avis": "Pour encore plus de goût, servez ces tranches de lard avec une salade croquante ou dans un sandwich gourmand.",
+   "cree": 1798277700000,
+   "photos": [
+    "r-lard-ketchup"
+   ]
+  },
+  {
+   "id": "r-hot-dog",
+   "k": "recette",
+   "nom": "Hot-dog",
+   "cat": "Plat",
+   "note": 0,
+   "temps": "",
+   "parts": "",
+   "niv": "",
+   "auteur": "",
+   "intro": "Simple, gourmand et toujours efficace, le hot-dog est un classique qui fait plaisir à tous les coups !",
+   "ing": "4 pains à hot-dog\n4 knackis\n1 échalote\nGruyère râpé\nKetchup\nMoutarde américaine",
+   "etapes": "Émincer une échalote et ouvrir les pains à hot-dog.\nRépartir l’échalote dans les pains, ajouter le ketchup, la moutarde américaine et du gruyère râpé.\nDéposer les knackis dans les pains puis faire chauffer au micro-ondes pendant 2 minutes.",
+   "avis": "Pour plus de gourmandise, il est possible d’ajouter des oignons frits.",
+   "cree": 1798277700000,
+   "photos": [
+    "r-hot-dog"
+   ]
+  },
+  {
+   "id": "r-guacamole",
+   "k": "recette",
+   "nom": "Guacamole",
+   "cat": "Apéro",
+   "note": 0,
+   "temps": "",
+   "parts": "",
+   "niv": "",
+   "auteur": "",
+   "intro": "La fraîcheur mexicaine à partager !",
+   "ing": "½ échalote\n3 avocats\n1 tomate ronde\nCitron",
+   "etapes": "Mettre l’avocat dans un récipient.\nAjouter la tomate coupée en très petits dés.\nAjouter la moitié d’une échalote finement émincée.\nÉcraser délicatement le tout à la fourchette, en laissant quelques morceaux d’avocat (ne pas utiliser de mixeur).\nAssaisonner avec du jus de citron pour apporter de la fraîcheur et éviter l’oxydation.\nMettre au frais minimum 30 minutes.",
+   "avis": "Ajouter plus de jus de citron pour plus de fraîcheur.",
+   "cree": 1798277700000,
+   "photos": [
+    "r-guacamole"
+   ]
+  },
+  {
+   "id": "r-gratin-munster",
+   "k": "recette",
+   "nom": "Gratin de pommes de terre au munster",
+   "cat": "Plat",
+   "note": 0,
+   "temps": "",
+   "parts": "",
+   "niv": "",
+   "auteur": "",
+   "intro": "Un gratin réconfortant et généreux, où le munster fondant sublime la douceur des pommes de terre et le goût fumé des lardons.",
+   "ing": "1 kg de pommes de terre\n250 g de lardons\n2 oignons\n20 cl de crème épaisse\n400 g de munster\nVin blanc\nPoivre du moulin\nHuile d’olive",
+   "etapes": "Nettoyer les pommes de terre puis les couper en rondelles homogènes.\nÉmincer les oignons puis les mettre dans une grande casserole afin de les faire suer avec de l’huile d’olive.\nAjouter les pommes de terre dans la casserole puis faire revenir le tout pendant 10 minutes tout en mélangeant.\nAjouter dans la casserole les lardons, le vin blanc, la crème et poivrer le tout avant de mélanger. Laisser mijoter 10 minutes à couvert.\nCouper le munster en lamelles.\nDans un plat, mettre une couche de la préparation puis une couche de munster et recommencer une fois.\nMettre au four pendant 20 minutes à 200 °C.",
+   "avis": "Les pommes de terre doivent être fondantes. Si ce n’est pas le cas, poursuivre la cuisson.",
+   "cree": 1798277700000,
+   "photos": [
+    "r-gratin-munster"
+   ]
+  },
+  {
+   "id": "r-gnocchis-chevre",
+   "k": "recette",
+   "nom": "Gnocchis au chèvre frais et tomates cerises",
+   "cat": "Plat",
+   "note": 0,
+   "temps": "",
+   "parts": "",
+   "niv": "",
+   "auteur": "",
+   "intro": "Un mariage crémeux et ensoleillé, où la douceur du chèvre rencontre la fraîcheur des tomates cerises.",
+   "ing": "600 g de gnocchis\n250 g de chèvre frais\n200 g de tomates cerises\n1 oignon\n10 cl de crème semi-épaisse\nHuile d’olive\nPoivre du moulin",
+   "etapes": "Dans une poêle, faire revenir les gnocchis dans un filet d’huile d’olive pendant 5 minutes pour les colorer, puis les réserver.\nCouper les tomates cerises en deux et émincer l’oignon.\nDans la même poêle, sans la nettoyer, faire revenir les tomates et l’oignon pendant 2 minutes.\nAjouter la crème et le chèvre frais dans la poêle. Laisser cuire la sauce pendant 5 minutes à feu doux, puis assaisonner avec du poivre.\nAjouter les gnocchis dans la poêle avec la sauce et les faire revenir quelques minutes afin qu’ils s’imprègnent bien des saveurs.",
+   "avis": "Au moment de servir, ajoutez un filet d’huile d’olive et un peu de persil ou de basilic frais pour apporter de la fraîcheur à votre plat.",
+   "cree": 1798277700000,
+   "photos": [
+    "r-gnocchis-chevre"
+   ]
+  },
+  {
+   "id": "r-gnocchis",
+   "k": "recette",
+   "nom": "Gnocchis à la tomate",
+   "cat": "Plat",
+   "note": 0,
+   "temps": "",
+   "parts": "",
+   "niv": "",
+   "auteur": "",
+   "intro": "De tendres gnocchis enrobés d’une crème onctueuse à la tomate, relevés d’échalote et de ciboulette, pour un plat simple, rapide et plein de fraîcheur.\nUn plat express, crémeux et parfumé qui met en valeur des ingrédients simples.",
+   "ing": "300 g de gnocchis\n1 tomate bien mûre\n2 à 3 cuillères à soupe de crème fraîche\n1 échalote\nCiboulette fraîche\nHuile d’olive extra vierge\nFleur de sel",
+   "etapes": "Dans une poêle, faire revenir les gnocchis pendant 1 minute.\nAjouter la tomate, l’échalote, la ciboulette et la crème, puis laisser cuire 5 à 6 minutes à feu doux.\nServir dans une assiette en ajoutant un filet d’huile d’olive et une pincée de fleur de sel.",
+   "avis": "Pour encore plus de saveur, ajoutez quelques feuilles de basilic frais ou un peu de parmesan râpé juste avant de servir.",
+   "cree": 1798277460000,
+   "photos": [
+    "r-gnocchis"
+   ]
+  },
+  {
+   "id": "r-galette",
+   "k": "recette",
+   "nom": "Galette à la fondue de poireaux et camembert",
+   "cat": "Plat",
+   "note": 0,
+   "temps": "",
+   "parts": "",
+   "niv": "",
+   "auteur": "",
+   "intro": "Une galette généreuse et réconfortante, où la douceur fondante des poireaux rencontre le caractère crémeux du camembert, relevée par la finesse du jambon sec.\nUne alliance authentique de saveurs bretonnes, simple et raffinée.",
+   "ing": "1 fondue de poireaux\n2 camemberts\n6 galettes de sarrasin\n6 tranches de jambon sec\nBeurre",
+   "etapes": "Faire fondre une noisette de beurre dans une poêle, puis y déposer une galette.\nRépartir au centre de la galette une portion de fondue de poireaux bien chaude.\nAjouter une tranche de jambon sec par-dessus.\nDisposer 4 à 5 morceaux de camembert sur le jambon.\nLaisser cuire 2 à 3 minutes, jusqu’à ce que le camembert soit bien fondu.\nReplier les bords de la galette et servir immédiatement.",
+   "avis": "",
+   "cree": 1798277460000,
+   "photos": [
+    "r-galette"
+   ]
+  },
+  {
+   "id": "r-fondue-bretonne",
+   "k": "recette",
+   "nom": "Fondue de poireaux à la bretonne",
+   "cat": "Plat",
+   "note": 0,
+   "temps": "",
+   "parts": "4",
+   "niv": "",
+   "auteur": "",
+   "intro": "Une alliance généreuse et réconfortante où la douceur du poireau rencontre le caractère fondant du camembert.",
+   "ing": "FONDUE DE POIREAUX\n(déjà préparée)\nSAUCE CAMEMBERT\n1 camembert (250 g)\n20 cl de crème liquide demi-épaisse\n5 cl de lait\nSel et poivre du moulin\nJAMBON FORÊT-NOIRE\n8 à 12 tranches fines\nPICKLES DE GALETTE DE SARRASIN\n1 galette de sarrasin\n10 cl de vinaigre de cidre\n10 cl d’eau\n1 c. à café de sucre\nQuelques grains de poivre noir\nDRESSAGE\n4 cercles de galette de sarrasin (8-10 cm)\nHuile de noisette ou de sésame (facultatif)\nMicro-pousses ou herbes fraîches (facultatif)",
+   "etapes": "PICKLES\nDécouper la galette en triangles ou en morceaux.\nPorter à ébullition le vinaigre, l’eau, le sucre et les grains de poivre.\nVerser sur les morceaux de galette et laisser mariner 30 min à température ambiante.\nÉgoutter et laisser sécher sur du papier absorbant.\nCERCLE DE GALETTE\nDécouper 4 cercles dans une galette de sarrasin avec un emporte-pièce (8-10 cm).\nRéchauffer dans une poêle bien chaude sans matière grasse 1 à 2 min de chaque côté pour les rendre croustillants.\nSAUCE CAMEMBERT\nRetirer la croûte du camembert et le couper en morceaux.\nDans une casserole, chauffer la crème et le lait.\nAjouter le camembert et faire fondre à feu doux en remuant jusqu’à obtenir une sauce lisse. Assaisonner avec du poivre.\nDRESSAGE DE LA BASE\nDéposer un cercle de galette de sarrasin croustillant au centre de l’assiette.\nFONDUE DE POIREAUX\nÀ l’aide d’un cercle, déposer la fondue de poireaux bien chaude sur le cercle de galette.\nTasser légèrement et retirer le cercle.\nSAUCE ET JAMBON\nNapper l’assiette de sauce camembert autour de la fondue.\nAjouter le jambon Forêt-Noire en chiffonnade sur le dessus.\nFINITIONS\nDisposer les pickles de galette de sarrasin pour apporter le croustillant.\nFinir avec un filet d’huile et quelques micro-pousses.\nDéguster aussitôt.",
+   "avis": "Pour encore plus de croustillant, vous pouvez déshydrater les pickles au four à 100 °C pendant 30 à 40 min après égouttage.",
+   "cree": 1798277460000,
+   "photos": [
+    "r-fondue-bretonne"
+   ]
+  },
+  {
+   "id": "r-fondu",
+   "k": "recette",
+   "nom": "Fondue de poireaux",
+   "cat": "Accompagnement",
+   "note": 0,
+   "temps": "",
+   "parts": "",
+   "niv": "",
+   "auteur": "",
+   "intro": "Un accompagnement doux et crémeux, où le poireau révèle toute sa tendresse dans une préparation onctueuse et délicatement assaisonnée.\nLa simplicité des beaux produits, sublimée par la douceur d’une cuisson lente.",
+   "ing": "8 blancs de poireaux\n20 cl de crème liquide semi-épaisse\nPoivre\nSel",
+   "etapes": "Émincer les blancs de poireaux en fines lamelles.\nDans une poêle, faire revenir les poireaux à feu doux jusqu’à ce qu’ils deviennent fondants.\nAjouter la crème et poursuivre la cuisson quelques minutes.\nAssaisonner avec le poivre et le sel, si nécessaire.",
+   "avis": "",
+   "cree": 1798277460000,
+   "photos": [
+    "r-fondu"
+   ]
+  },
+  {
+   "id": "r-echine",
+   "k": "recette",
+   "nom": "Échine de porc à la bière et à la moutarde",
+   "cat": "Plat",
+   "note": 0,
+   "temps": "",
+   "parts": "",
+   "niv": "",
+   "auteur": "",
+   "intro": "Un plat mijoté et réconfortant, où la bière et la moutarde à l’ancienne subliment la tendresse du porc dans une sauce onctueuse et parfumée.",
+   "ing": "1 kg d’échine de porc\n100 à 200 g de lardons\n2 oignons\n20 cl de crème semi-épaisse\n33 cl de bière blonde ou brune\n100 g de moutarde à l’ancienne\nPoivre\nPersil\nHuile d’olive\nFarine",
+   "etapes": "Couper l’échine de porc en cubes et émincer les oignons.\nDans une grande casserole, mettre de l’huile d’olive et y déposer les oignons, les lardons et le porc. Faire revenir jusqu’à ce que la viande soit légèrement colorée.\nAjouter la bière et la crème avec deux cuillères à soupe de farine, mélanger, puis ajouter la moutarde à l’ancienne. Remuer le tout pour bien mélanger les arômes.\nAssaisonner avec un peu de poivre et de persil, puis laisser cuire 15 à 20 minutes à feu doux à couvert.",
+   "avis": "Servir bien chaud avec du riz.\nAvec les abats, le gras, les pelures de légumes et les os, il est possible de faire un bouillon de porc.",
+   "cree": 1798277460000,
+   "photos": [
+    "r-echine"
+   ]
+  },
+  {
+   "id": "r-croziflette",
+   "k": "recette",
+   "nom": "Croziflette vosgienne",
+   "cat": "Plat",
+   "note": 0,
+   "temps": "",
+   "parts": "",
+   "niv": "",
+   "auteur": "",
+   "intro": "Un plat rustique et réconfortant aux saveurs montagnardes, où le reblochon fondant enrobe de tendres crozets et des lardons dorés.\nLa générosité des Vosges dans un plat doré et fondant, parfait pour les soirées d’hiver.",
+   "ing": "Un paquet de crozets\nUn reblochon d’environ 500 g\nEnviron 300 g de lardons\nUn oignon jaune\nCrème fraîche\nPoivre\nVin rosé",
+   "etapes": "Faire cuire les crozets dans de l’eau bouillante pendant environ 15 minutes, puis les égoutter.\nPendant ce temps, faire revenir l’oignon et les lardons dans une poêle. Une fois cuits, déglacer avec un demi-verre de rosé. Ajouter ensuite la crème fraîche et le poivre, puis bien mélanger.\nCouper le reblochon en deux. Tailler une moitié en dés et l’ajouter à la préparation aux lardons.\nCouper l’autre moitié du reblochon en lamelles.\nDans un grand plat, disposer une couche de crozets, puis la préparation aux lardons, puis le reste des crozets.\nAjouter un peu de préparation aux lardons sur le dessus, puis disposer les lamelles de reblochon. Verser le jus de la préparation s’il en reste.\nMettre au four à 180 °C pendant 20 à 30 minutes, jusqu’à ce que le dessus soit bien gratiné.",
+   "avis": "Servez avec une salade verte pour équilibrer.\nPour plus de saveur, ajoutez une pointe de muscade ou d’ail dans la crème.",
+   "cree": 1798277460000,
+   "photos": [
+    "r-croziflette"
+   ]
+  },
+  {
+   "id": "r-crozet",
+   "k": "recette",
+   "nom": "Crozets au munster, façon tartiflette",
+   "cat": "Plat",
+   "note": 0,
+   "temps": "",
+   "parts": "",
+   "niv": "",
+   "auteur": "",
+   "intro": "Un plat généreux et réconfortant aux saveurs de montagne, où le fondant du munster enrobe les crozets pour un vrai moment de gourmandise.",
+   "ing": "400 g de crozets\n1 oignon\n20 cl de crème fraîche\n100 g de crème de munster\n2 cuillères à soupe de moutarde à l’ancienne\n300 g de lardons\nUn peu de vin blanc",
+   "etapes": "Faire cuire les crozets dans une grande casserole d’eau bouillante pendant 15 minutes. Égoutter et réserver.\nÉmincer l’oignon.\nDans une poêle, faire revenir l’oignon et les lardons jusqu’à ce qu’ils soient bien dorés, puis déglacer avec un peu de vin blanc.\nDans un bol, mélanger la crème fraîche, la crème de munster et deux cuillères à soupe de moutarde à l’ancienne.\nDans un plat à gratin, déposer une couche de crozets, puis la préparation à la crème avec les lardons et les oignons, et terminer par une dernière couche de crozets.\nEnfourner pendant 10 minutes à 180 °C, jusqu’à ce que le dessus soit bien doré.",
+   "avis": "Pour encore plus de saveur, vous pouvez ajouter un peu de fromage râpé sur le dessus avant d’enfourner.",
+   "cree": 1798277460000,
+   "photos": [
+    "r-crozet"
+   ]
+  },
+  {
+   "id": "r-croq",
+   "k": "recette",
+   "nom": "Croq’ Vache qui rit",
+   "cat": "Plat",
+   "note": 0,
+   "temps": "",
+   "parts": "",
+   "niv": "",
+   "auteur": "",
+   "intro": "Un croque-monsieur gourmand et fondant, revisité avec la douceur crémeuse de la Vache qui rit et des tomates cerises juteuses.",
+   "ing": "10 tranches de pain de mie\n10 carrés de Vache qui rit\n10 à 20 tomates cerises\n10 tranches de jambon\nSalade (feuilles de laitue ou de batavia)\nGruyère râpé\nBeurre",
+   "etapes": "Sur un plan de travail, disposer dix tranches de pain de mie.\nÉtaler un carré de Vache qui rit sur chaque tranche.\nAjouter quelques feuilles de salade puis déposer une tranche de jambon sur chaque croque.\nCouper les tomates cerises en deux et les disposer sur chaque croque.\nDéposer sur le dessus une noix de beurre puis parsemer de gruyère râpé.\nEnfourner à 180 °C pendant 10 minutes jusqu’à ce que le dessus soit bien doré et le fromage fondu.",
+   "avis": "Il est possible de déguster ce croque froid ou tiède. On peut le servir avec une petite salade verte pour un repas complet et équilibré.",
+   "cree": 1798277460000,
+   "photos": [
+    "r-croq"
+   ]
+  },
+  {
+   "id": "r-crevettes",
+   "k": "recette",
+   "nom": "Crevettes à l’ail et curcuma",
+   "cat": "Plat",
+   "note": 0,
+   "temps": "",
+   "parts": "",
+   "niv": "",
+   "auteur": "",
+   "intro": "Une recette simple et parfumée qui met en valeur la douceur des crevettes grises fraîches relevée par l’ail, le curcuma et le persil.",
+   "ing": "300 à 400 g de crevettes grises fraîches\nHuile d’olive\nBeurre\n4 gousses d’ail\nPersil frais\nSel\nPoivre du moulin\nCurcuma en poudre",
+   "etapes": "Bien nettoyer les crevettes à l’eau froide puis égoutter.\nDans une poêle bien chaude, verser un filet d’huile d’olive et ajouter une noisette de beurre.\nAjouter les crevettes dans la poêle et les faire revenir à feu vif pendant 2 minutes, jusqu’à ce qu’elles ne soient plus translucides.\nÉmincer finement le persil et l’ail.\nBaisser le feu. Ajouter une noisette de beurre, une cuillère à soupe de curcuma et l’ail émincé. Faire revenir 30 secondes en remuant.\nHors du feu, incorporer le persil émincé et assaisonner avec le sel et le poivre selon vos envies. Mélanger délicatement, toujours hors du feu.",
+   "avis": "Servir avec des tranches de pain grillé à l’ail ou simplement à l’apéro pour un moment convivial et savoureux.",
+   "cree": 1798277460000,
+   "photos": [
+    "r-crevettes"
+   ]
+  },
+  {
+   "id": "r-courgettes",
+   "k": "recette",
+   "nom": "Courgettes au chèvre et lardons",
+   "cat": "Plat",
+   "note": 0,
+   "temps": "",
+   "parts": "",
+   "niv": "",
+   "auteur": "",
+   "intro": "Un plat crémeux et savoureux où la douceur du chèvre rencontre la tendresse des courgettes et le goût fumé des lardons.",
+   "ing": "3 courgettes\n1 bûche de chèvre\n1 oignon\n20 cl de crème épaisse\n150 à 300 g de lardons\nPoivre du moulin\nThym\nSel\nHuile d’olive",
+   "etapes": "Émincer l’oignon et couper les courgettes en lamelles dans la longueur.\nDans une poêle chaude, verser un filet d’huile d’olive, y mettre les lamelles de courgettes puis les faire revenir 5 minutes pour qu’elles colorent.\nAjouter les lardons et l’oignon, puis bien mélanger. Assaisonner avec du poivre, du thym et un peu de sel, puis mélanger à nouveau.\nLaisser cuire pendant 5 minutes à feu vif à couvert.\nRâper ou couper le chèvre en très petits morceaux.\nDans la poêle, ajouter la crème et le chèvre, puis laisser mijoter 5 minutes à couvert.\nServir bien chaud, les courgettes bien fondantes.",
+   "avis": "Ajouter du gruyère râpé pour encore plus de gourmandise.",
+   "cree": 1798277460000,
+   "photos": [
+    "r-courgettes"
+   ]
+  },
+  {
+   "id": "r-coquillette",
+   "k": "recette",
+   "nom": "Coquillettes au morbier et saucisse de Toulouse",
+   "cat": "Plat",
+   "note": 0,
+   "temps": "",
+   "parts": "",
+   "niv": "",
+   "auteur": "",
+   "intro": "Un plat généreux et réconfortant, qui marie la douceur fondante du morbier au caractère savoureux de la saucisse de Toulouse, pour un pur moment de gourmandise.",
+   "ing": "350 g de coquillettes\n250 g de morbier\n4 saucisses de Toulouse\n1 pincée de piment d’Espelette\n20 g de beurre\nHuile d’olive",
+   "etapes": "Dans une grande casserole d’eau bouillante, faire cuire les saucisses de Toulouse pendant 20 minutes. Les égoutter puis les couper en dés.\nDans une poêle, faire revenir les dés de saucisse avec un peu d’huile d’olive jusqu’à ce qu’ils soient bien dorés et qu’une légère croûte se forme. Les réserver.\nDans la même poêle, faire fondre 20 g de beurre, ajouter les coquillettes et bien mélanger. Verser 300 ml d’eau.\nLaisser mijoter jusqu’à cuisson complète des pâtes, en remuant régulièrement. Rajouter de l’eau au besoin. Ajouter une pincée de piment d’Espelette.\nAjouter le morbier coupé en morceaux et bien mélanger jusqu’à ce qu’il soit fondu et enrobe parfaitement les pâtes.\nServir bien chaud dans une assiette creuse et disposer par-dessus les morceaux de saucisse.",
+   "avis": "Pour plus de gourmandise, il est possible de réaliser une tuile de gruyère au four et de la disposer sur le dessus du plat, afin de la casser au moment de servir.",
+   "cree": 1798277460000,
+   "photos": [
+    "r-coquillette"
+   ]
+  },
+  {
+   "id": "r-chouchou",
+   "k": "recette",
+   "nom": "Chouchou de La Réunion",
+   "cat": "Plat",
+   "note": 0,
+   "temps": "",
+   "parts": "",
+   "niv": "",
+   "auteur": "",
+   "intro": "Un gratin crémeux et parfumé, véritable incontournable de la cuisine réunionnaise, à base de chouchou fondant, de lardons dorés et d’une béchamel onctueuse.\nUn gratin convivial et savoureux, parfait pour accompagner un bon cari ou à déguster seul.",
+   "ing": "5 chouchous\n500 ml de béchamel\n1 oignon\n1 poivron\n150 g de gruyère (ou plus)\n300 g de lardons (ou plus)\nHuile d’olive\nSel\nPoivre\nThym\nCurcuma",
+   "etapes": "Éplucher puis couper les chouchous en dés.\nÉmincer l’oignon et le poivron.\nPréparer une béchamel.\nFaire bouillir de l’eau dans une casserole et y plonger les chouchous pendant 30 à 40 minutes, jusqu’à ce qu’ils soient presque fondants.\nFaire revenir les lardons, l’oignon et le poivron dans une poêle, puis réserver.\nÉgoutter les chouchous précuits, puis les remettre dans la casserole avec un filet d’huile d’olive.\nAssaisonner avec le thym, un peu de sel et de poivre, puis faire revenir pendant 5 minutes.\nAjouter 1 à 2 cuillères à soupe de curcuma aux chouchous et poursuivre la cuisson pendant 10 minutes.\nDans un plat, disposer les préparations en couches en commençant par les chouchous, puis la béchamel, la préparation aux lardons, à nouveau les chouchous, la béchamel, et terminer par une généreuse couche de gruyère.\nEnfourner à 150 °C pendant 40 minutes.",
+   "avis": "Vous pouvez ajouter plus de lardons et de gruyère pour encore plus de gourmandise !",
+   "cree": 1798277460000,
+   "photos": [
+    "r-chouchou"
+   ]
+  },
+  {
+   "id": "r-chevre-four",
+   "k": "recette",
+   "nom": "Chèvre au four",
+   "cat": "Entrée",
+   "note": 0,
+   "temps": "",
+   "parts": "",
+   "niv": "",
+   "auteur": "",
+   "intro": "Fondant, parfumé et légèrement caramélisé, ce chèvre au four au miel et au thym est une entrée simple et savoureuse qui réchauffe les cœurs.\nUne alliance parfaite entre le fondant du chèvre, le croustillant du lard et la douceur du miel.",
+   "ing": "Une bûche de chèvre\n8 à 10 fines tranches de lard\nMiel\nThym\nPoivre",
+   "etapes": "Déposer un peu de miel sur la bûche de chèvre et ajouter du thym.\nEntourer la bûche avec les tranches de lard.\nAjouter à nouveau un peu de miel sur le dessus.\nMettre le tout au four pendant 10 minutes à 180 °C.\nAssaisonner avec du poivre, puis ajouter d’autres épices en option selon les goûts.",
+   "avis": "Ajoutez un peu de romarin ou d’herbes de Provence pour plus de parfum.\nServez avec une salade verte ou des légumes rôtis.",
+   "cree": 1798277460000,
+   "photos": [
+    "r-chevre-four"
+   ]
+  },
+  {
+   "id": "r-carpaccio",
+   "k": "recette",
+   "nom": "Carpaccio de silure",
+   "cat": "Entrée",
+   "note": 0,
+   "temps": "",
+   "parts": "2",
+   "niv": "",
+   "auteur": "",
+   "intro": "Délicat et raffiné, ce carpaccio de silure fumé se marie à merveille avec le citron, l’échalote et une touche d’épices pour une entrée tout en fraîcheur.\nUne entrée fraîche et élégante, idéale pour commencer un repas en légèreté.",
+   "ing": "150 g de silure fumé\n1 petite échalote\n1/2 citron (jus + zeste)\n2 à 3 c. à soupe d’huile d’olive\n1 pincée d’épices (piment d’Espelette, paprika ou piment doux)\nPoivre du moulin",
+   "etapes": "Placez le silure fumé 10 à 15 min au congélateur pour faciliter la découpe.\nCoupez-le en tranches très fines à l’aide d’un couteau bien affûté et disposez-les à plat sur une assiette froide.\nÉmincez très finement l’échalote.\nDans un petit bol, mélangez le jus de citron, le zeste, l’huile d’olive, les épices et un tour de poivre.\nVersez délicatement la vinaigrette sur le poisson.\nParsemez d’échalote et laissez reposer 3 à 5 minutes avant de déguster.",
+   "avis": "Plus le citron marine longtemps, plus le poisson devient ferme. 3 à 5 minutes suffisent pour révéler toutes les saveurs !",
+   "cree": 1798277460000,
+   "photos": [
+    "r-carpaccio"
+   ]
+  },
+  {
+   "id": "r-cake",
+   "k": "recette",
+   "nom": "Cake chorizo cheddar",
+   "cat": "Apéro",
+   "note": 0,
+   "temps": "",
+   "parts": "",
+   "niv": "",
+   "auteur": "",
+   "intro": "Un cake généreux et savoureux, qui allie le caractère du chorizo à la douceur fondante du cheddar. Parfait pour l’apéritif, un pique-nique ou un repas léger !\nUn cake qui met tout le monde d’accord !",
+   "ing": "4 œufs\n240 g de farine\n1 sachet de levure chimique\n200 g de cheddar\n200 g de chorizo fort\n2 échalotes\nHuile d’olive",
+   "etapes": "Dans un récipient, mettre les 4 œufs, la farine, la levure chimique et 3 cuillères à soupe d’huile d’olive. Mélanger au fouet jusqu’à obtenir une pâte bien lisse, sans grumeaux.\nÉmincer les échalotes et couper le chorizo en petits morceaux.\nAjouter le chorizo et les échalotes dans le récipient, puis râper les 200 g de cheddar directement dans la préparation. Mélanger délicatement.\nVerser la préparation dans un moule à cake préalablement beurré (ou recouvert de papier cuisson).\nEnfourner en chaleur traditionnelle pendant 50 minutes à 180 °C.\nPour vérifier la cuisson, planter la pointe d’un couteau au centre du cake : elle doit ressortir propre ou avec quelques miettes. Si ce n’est pas le cas, poursuivre la cuisson quelques minutes.",
+   "avis": "Pour encore plus de gourmandise, vous pouvez ajouter des olives, ou faire revenir le chorizo et les échalotes dans une poêle avant de les incorporer à la pâte, afin de développer toutes les saveurs.",
+   "cree": 1798277460000,
+   "photos": [
+    "r-cake"
+   ]
+  },
+  {
+   "id": "r-burger-camembert",
+   "k": "recette",
+   "nom": "Burger sauce camembert, lardons et whisky",
+   "cat": "Plat",
+   "note": 0,
+   "temps": "",
+   "parts": "",
+   "niv": "",
+   "auteur": "",
+   "intro": "Un burger gourmand et généreux, avec une sauce onctueuse au camembert, lardons et whisky.",
+   "ing": "4 pains à burger briochés\n4 steaks hachés\n1 oignon jaune\nUn demi-camembert\n300 g de lardons\n3 carrés de Kiri\n10 à 20 cl de lait\n5 à 10 cl de whisky, selon les envies\nHuile d’olive\nPoivre",
+   "etapes": "Émincer l’oignon et le faire revenir avec de l’huile d’olive puis réserver.\nDans une poêle, faire revenir les lardons, puis verser le whisky et laisser jusqu’à évaporation de l’alcool.\nDans une casserole, mettre le Kiri, le camembert en morceaux, le lait et les lardons avec le gras puis laisser mijoter jusqu’à ce que le fromage soit fondu puis assaisonner avec du poivre.\nMettre la préparation dans un mixeur pour en faire une sauce.\nFaire revenir les steaks dans la poêle où ont cuit les lardons.\nPour la préparation, prendre le pain brioché, puis sur une tranche mettre les oignons, le steak, un peu de sauce, puis fermer avec l’autre tranche et remettre un peu de sauce.",
+   "avis": "Pour plus de goût, il est possible d’ajouter une sauce ketchup et de la mâche.",
+   "cree": 1798277460000,
+   "photos": [
+    "r-burger-camembert"
+   ]
+  },
+  {
+   "id": "r-burger-chevre",
+   "k": "recette",
+   "nom": "Burger chèvre, lardons et oignons confits",
+   "cat": "Plat",
+   "note": 0,
+   "temps": "",
+   "parts": "",
+   "niv": "",
+   "auteur": "",
+   "intro": "Un burger gourmand et savoureux qui marie le fondant du chèvre, le croustillant des lardons et la douceur des oignons confits.\nDes saveurs généreuses et équilibrées pour un burger irrésistible.",
+   "ing": "4 pains à burger briochés\n4 steaks hachés\n1 bûche de chèvre\n1 oignon rouge\n100 g de lardons\nSauce moutarde-miel (ou une autre sauce de votre choix)\nHuile d’olive",
+   "etapes": "Émincer un oignon rouge.\nDans une poêle, faire revenir l’oignon avec un filet d’huile d’olive. Ajouter les lardons et poursuivre la cuisson jusqu’à ce que les lardons soient presque croustillants et que l’oignon soit légèrement confit. Réserver.\nDans une autre poêle, faire cuire les steaks hachés avec un peu d’huile d’olive. Les écraser légèrement à l’aide d’une spatule pour obtenir une belle croûte de cuisson.\nDéposer les pains à burger ouverts sur une plaque de cuisson et tartiner chaque face intérieure de sauce.\nSur la base du pain, déposer un steak haché, puis le mélange oignons-lardons. Ajouter ensuite trois fines tranches de chèvre.\nRefermer le burger avec le dessus du pain brioché.",
+   "avis": "",
+   "cree": 1798277460000,
+   "photos": [
+    "r-burger-chevre"
+   ]
+  },
+  {
+   "id": "r-bouchon",
+   "k": "recette",
+   "nom": "Bouchon de La Réunion",
+   "cat": "Plat",
+   "note": 0,
+   "temps": "",
+   "parts": "",
+   "niv": "",
+   "auteur": "",
+   "intro": "Le bouchon, petit trésor de la cuisine réunionnaise, fondant et savoureux, à déguster bien chaud.",
+   "ing": "1 kg de farce porc et veau\n4 cuillères à soupe de farine de manioc\n2 oignons jaunes\n½ botte d’oignon vert\n5 cuillères à soupe de sauce soja salée\nPoivre\nPâte à ravioles (carrés d’environ 10x10 cm)\nVe-tsing (facultatif, environ 3 cuillères à café)",
+   "etapes": "Émincer finement les oignons et le vert des tiges d’oignon vert.\nDans un grand saladier, mettre la chair à saucisse (porc et veau).\nAjouter sur la viande : la farine de manioc, les oignons émincés, les verts d’oignon vert, la sauce soja, le poivre et le ve-tsing. Bien mélanger jusqu’à obtenir une farce homogène.\nDans des carrés de pâte à ravioles d’environ 10x10 cm, déposer une petite cuillère à café de farce au centre. Plier la raviole en joignant les bords avec un mélange d’eau et de farine tiède afin d’enfermer hermétiquement la farce.\nFaire cuire à la vapeur environ 15 minutes pour une cuisson parfaite.",
+   "avis": "Pour encore plus de fraîcheur, il est possible d’ajouter du zeste de combava dans la farce.",
+   "cree": 1798277460000,
+   "photos": [
+    "r-bouchon"
+   ]
+  },
+  {
+   "id": "r-americain",
+   "k": "recette",
+   "nom": "Américain bouchon gratiné de La Réunion",
+   "cat": "Plat",
+   "note": 0,
+   "temps": "",
+   "parts": "2",
+   "niv": "",
+   "auteur": "",
+   "intro": "Un classique réunionnais généreux et savoureux, à la fois fondant et croustillant.",
+   "ing": "1 baguette\n8 bouchons La Réunion\n1/4 d’oignon\nEmmental râpé\nCheddar en tranches ou râpé\n1 à 2 sauces au choix (ketchup, sauce pomme frites, moutarde ou autres…)\nBeurre",
+   "etapes": "Faire cuire les bouchons à la vapeur.\nCouper la baguette en deux, puis l’ouvrir. Tartiner l’intérieur des deux faces avec du beurre.\nÉmincer finement l’oignon.\nDans la baguette, répartir la sauce, l’oignon émincé et les bouchons une fois cuits.\nAjouter l’emmental râpé et le cheddar.\nEnfourner à 180 °C pendant 5 minutes, jusqu’à ce que le dessus soit bien gratiné.",
+   "avis": "Pour un américain encore plus gourmand et complet, ajoutez des frites à l’intérieur de votre américain.",
+   "cree": 1798277460000,
+   "photos": [
+    "r-americain"
+   ]
+  },
+  {
+   "id": "r-aiguillettes",
+   "k": "recette",
+   "nom": "Aiguillettes de poulet",
+   "cat": "Plat",
+   "note": 0,
+   "temps": "",
+   "parts": "",
+   "niv": "",
+   "auteur": "",
+   "intro": "",
+   "ing": "6 aiguillettes de poulet\nYaourt nature\nCitron\nPaprika\nCumin\nHuile d’olive\nChapelure ou corn flakes",
+   "etapes": "Dans un bol, mettre une cuillère à soupe de yaourt.\nAjouter deux cuillères à café de paprika, deux cuillères à café de cumin, une cuillère à soupe d’huile d’olive et un peu de jus de citron, puis bien mélanger le tout.\nAjouter ensuite les 6 aiguillettes de poulet et mélanger pour bien les enrober de marinade.\nRouler les aiguillettes dans de la chapelure ou dans des corn flakes broyés.\nEnfin, les plonger dans une huile de friture bien chaude pendant 2 à 3 minutes, jusqu’à ce qu’elles soient cuites et dorées.",
+   "avis": "Servir chaud avec une sauce pour y tremper le poulet croustillant.",
+   "cree": 1798277460000,
+   "photos": [
+    "r-aiguillettes"
+   ]
+  },
+  {
+   "id": "fmy4jwv6ivxr7",
+   "k": "epicu",
+   "cree": 1798297503709,
+   "nom": "Le 1802",
+   "cat": "Bistrot",
+   "note": 4,
+   "prix": "€€€",
+   "ville": "Besançon",
+   "adresse": "Place Granvelle, 2 Rue Lacoré, 25000 Besançon",
+   "date": "2026-04-15",
+   "auteur": "",
+   "plat": "",
+   "lien": "https://maps.app.goo.gl/HxkB7Qg2pGh3dXyh9?g_st=ic",
+   "avis": "",
+   "photos": [
+    "pmy4jwkvrm10fvk",
+    "pmy4jwngh5h9mlz",
+    "pmy4jwq0d2cs27g",
+    "pmy4jwsl0m25v2m",
+    "pmy4jwv6iez56xa"
+   ]
+  }
+ ]
+}
