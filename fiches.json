@@ -1104,6 +1104,8 @@
    "plat": "",
    "lien": "https://maps.app.goo.gl/S5F746gsQy7qs3faA?g_st=ic",
    "avis": "Très bon restaurant.\nRestaurant à faire si vous venez sur Colmar sans aucune hésitation.\nLe personnel est au petit soin et est très aimable et la cuisine rien à dire.",
+   "lat": 48.07408,
+   "lon": 7.35872,
    "photos": [
     "pmy4lf1cpzig2gq",
     "pmy4lf1dd65q2da",
@@ -1111,9 +1113,7 @@
     "pmy4lf1eqa0wm0h",
     "pmy4lf1fcdnhidn",
     "pmy4lf1fy0kae4e"
-   ],
-   "lat": 48.07405,
-   "lon": 7.35871
+   ]
   },
   {
    "id": "fmy4ljgx85biw",
