@@ -1085,7 +1085,9 @@
     "pmy4la8mtqc5zqt",
     "pmy4la8n79w5mot",
     "pmy4la8nw2p1lvq"
-   ]
+   ],
+   "lat": 47.42439,
+   "lon": 1.00945
   },
   {
    "id": "fmy4lf1fyv5vq",
@@ -1109,7 +1111,9 @@
     "pmy4lf1eqa0wm0h",
     "pmy4lf1fcdnhidn",
     "pmy4lf1fy0kae4e"
-   ]
+   ],
+   "lat": 48.07405,
+   "lon": 7.35871
   },
   {
    "id": "fmy4ljgx85biw",
@@ -1131,7 +1135,9 @@
     "pmy4ljgvs2pt250",
     "pmy4ljgwk7qw60y",
     "pmy4ljgx8sewvg1"
-   ]
+   ],
+   "lat": 48.04161,
+   "lon": 7.13393
   }
  ]
 }
